@@ -1,0 +1,122 @@
+[
+  {
+    "questionNo": "Q1",
+    "question": "How much money is this?<br><img width='45%' src='./question/1.png'>",
+    "options": ["$1", "$2", "$3", "$5"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q2",
+    "question": "How much shown?<br><img width='40%' src='./question/2.png'>",
+    "options": ["$2", "$3", "$4", "$1"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q3",
+    "question": "This note is equal to how many cents?<br><img width='40%' src='./question/3.png'>",
+    "options": ["500¢", "50¢", "100¢", "50"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q4",
+    "question": "How much is this?<br><img width='50%' src='./question/4.png'>",
+    "options": ["$1.50", "$0.30", "$3", "$5"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q5",
+    "question": "How much is this?<br><img width='40%' src='./question/5.png'>",
+    "options": ["$4", "$6", "$8", "$10"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q6",
+    "question": "How much is this?<br><img width='60%' src='./question/6.png'>",
+    "options": ["$10", "$1", "$0.10", "$100"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q7",
+    "question": "How many cents equal this?<br><img width='40%' src='./question/7.png'>",
+    "options": ["100¢", "1000¢", "10¢", "10,000¢"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q8",
+    "question": "How many cents equal this?<br><img width='40%' src='./question/8.png'>",
+    "options": ["200¢", "2000¢", "$200", "20¢"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q9",
+    "question": "How much money is this?<br><img width='80%' src='./question/9.png'>",
+    "options": ["$2", "$3", "$4", "$5"],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q10",
+    "question": "How much is this?<br><img width='70%' src='./question/10.png'>",
+    "options": ["$1", "$0.50", "$0.70", "$.20"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q11",
+    "question": "Emma has $2. How many cents?",
+    "options": ["20¢", "200¢", "2000¢"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q12",
+    "question": "Noah has 400¢. How many dollars?",
+    "options": ["$40", "$0.40", "$4"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q13",
+    "question": "Lucas has 700¢. His friend gives him 300¢. Total?",
+    "options": ["$7", "$13", "$10"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q14",
+    "question": "A book costs 1200¢. In dollars?",
+    "options": ["$12", "$1.20", "$120"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q15",
+    "question": "Ella has $9. She spends 300¢. Left?",
+    "options": ["$3", "$6", "$12"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q16",
+    "question": "Mia has $5 and $2. Total in cents.",
+    "options": ["500¢", "700¢", "600¢"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q17",
+    "question": "Liam has $10. He gives 200¢. How much does he have now?",
+    "options": ["600¢", "800¢", "100¢"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q18",
+    "question": "Ava buys a sandwich for 500¢. What is the amount in dollars?",
+    "options": ["$5", "$50", "$500"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q19",
+    "question": "Jack has $1, $2 and $5. How much does he have?",
+    "options": ["700¢", "800¢", "900¢"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q20",
+    "question": "Olivia has 300¢. She needs 500¢. How much more?",
+    "options": ["200¢", "100¢", "50¢"],
+    "correct": 0
+  }
+]
